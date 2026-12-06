@@ -139,3 +139,4 @@ Thank you to everyone who uses neo, files bugs, sends PRs, and stars the repo.
 <p align="center">
 <sub>Credits: <a href="https://www.chromium.org/">Chromium</a> and <a href="https://github.com/ungoogled-software/ungoogled-chromium">ungoogled-chromium</a> · <a href="LICENSE">AGPL-3.0</a> · © 2026 Felafax, Inc.</sub>
 </p>
+Created by Jason Heise Ownes by heisejason-png Giters https://www.meta.com
